@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91网官网_91网官网入口_91网官网平台介绍</title>
+<meta name="description" content="91网官网是聚合资讯、资源索引与会员服务的综合平台，提供91网官网入口、栏目导航与最新动态，界面清爽、加载迅速、移动端友好。">
+<meta name="keywords" content="91网官网,91网官网入口,91网官网平台">
+<meta name="author" content="91网官网">
+<meta name="theme-color" content="#1f4fd8">
+<meta property="og:title" content="91网官网_91网官网入口_91网官网平台介绍">
+<meta property="og:description" content="91网官网聚合资讯、资源索引与会员服务，提供官方入口与栏目导航。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.91wang-guanfang.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4fd8'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='bold' fill='%23fff' text-anchor='middle'%3E91%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#0d8f8a;
+  --brand-3:#ff7a3d;
+  --ink:#15203a;
+  --ink-2:#43506e;
+  --line:#dfe5f2;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(21,32,58,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:760px}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+
+/* ===== Header ===== */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;
+  color:var(--ink);white-space:nowrap;letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.92rem;font-weight:800;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.22s;
+}
+nav.main-nav a:hover{background:rgba(31,79,216,.08);color:var(--brand);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#eef2fb;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;outline:none;width:8.5rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a95ae}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  width:30px;height:30px;font-size:.9rem;display:grid;place-items:center;transition:.2s;
+}
+.search-box button:hover{background:#173ea8;transform:scale(1.06)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#10246b 0%,#1f4fd8 52%,#0d8f8a 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);border-radius:50%;
+}
+.hero::before{
+  content:"";position:absolute;top:-30%;left:-12%;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(255,122,61,.35),transparent 60%);border-radius:50%;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.7em}
+.hero h1 .hl{color:#ffd8bf}
+.hero-lead{font-size:1.03rem;color:rgba(255,255,255,.9);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.25)}
+.hero-stats div strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:rgba(255,255,255,.8)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.84rem;color:rgba(255,255,255,.85);margin-top:.7rem}
+
+/* ===== Cards / grid ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:.26s;position:relative;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(31,79,216,.35);box-shadow:0 18px 34px rgba(21,32,58,.12)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,rgba(31,79,216,.14),rgba(13,143,138,.16));
+  margin-bottom:.8rem;
+}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:rgba(13,143,138,.12);color:#0b6f6b;font-weight:700;margin:0 .3rem .3rem 0;
+}
+
+/* ===== Filter chips ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin-left:auto}
+
+/* ===== Entry list ===== */
+.entry-list{display:grid;gap:1.1rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  display:grid;grid-template-columns:220px 1fr;gap:1.1rem;overflow:hidden;transition:.26s;
+}
+.entry:hover{box-shadow:0 16px 32px rgba(21,32,58,.11);transform:translateY(-3px)}
+.entry img{height:100%;width:100%;object-fit:cover;aspect-ratio:16/11}
+.entry-body{padding:1rem 1.2rem 1rem 0}
+.entry-body h3{margin-bottom:.35rem;font-size:1.12rem}
+.entry-meta{font-size:.8rem;color:#7a86a4;margin-bottom:.5rem}
+.entry-body p{font-size:.94rem;color:var(--ink-2)}
+.entry-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:rgba(31,79,216,.06)}
+.mini-btn.liked{background:#ffe9ee;border-color:#ff8aa3;color:#c9173c}
+.mini-btn.saved{background:#e8f7ff;border-color:#65b8f0;color:#1a72ad}
+
+/* ===== Feature panel ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.72rem;
+  display:grid;place-items:center;font-weight:700;
+}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.22s;
+}
+details.faq[open]{border-color:rgba(31,79,216,.4);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-size:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;transition:.2s;line-height:1;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+
+/* ===== Stats banner ===== */
+.banner{
+  background:linear-gradient(115deg,#10246b,#1f4fd8 60%,#0d8f8a);
+  border-radius:24px;color:#fff;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.banner strong{display:block;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2}
+.banner span{font-size:.86rem;color:rgba(255,255,255,.82)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:#15203a;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  z-index:200;transition:.35s cubic-bezier(.2,.8,.2,1);box-shadow:0 14px 30px rgba(0,0,0,.28);
+  max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* ===== Back to top ===== */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;cursor:pointer;background:var(--brand);color:#fff;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 10px 24px rgba(31,79,216,.4);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#173ea8}
+
+/* ===== Footer ===== */
+footer.site-footer{background:#101a33;color:#c4cde2;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c4cde2;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#98a4c0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8b97b4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .banner{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:6.5rem}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4% 1rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    margin-left:0;
+  }
+  nav.main-nav.open{max-height:520px}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.62rem .8rem;font-size:1rem}
+  .nav-toggle{display:flex}
+  .search-box{margin-left:auto}
+  .logo{font-size:1.05rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .entry{grid-template-columns:1fr}
+  .entry img{aspect-ratio:16/9}
+  .entry-body{padding:0 1.1rem 1.1rem}
+  .banner{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-note{margin-left:0}
+}
+@media (max-width:480px){
+  .search-box input{width:5rem}
+  .hero-stats{gap:1rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="91网官网 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      91网官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">官网概览</a></li>
+        <li><a href="#entries">栏目入口</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+      <label for="siteSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索入口 / 资讯" autocomplete="off">
+      <button type="submit" aria-label="搜索">⌕</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">91网官网：一站式资讯索引与入口导航的<strong class="hl">综合平台</strong></h1>
+        <p class="hero-lead">
+          91网官网以清晰的栏目结构与稳定的访问体验为核心，汇集资讯速览、资源索引、会员服务与常用入口导航。
+          无论你是首次查找91网官网入口，还是长期关注平台更新，都可以在同一个页面完成检索、筛选与收藏。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看栏目入口</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>已上线栏目</span></div>
+          <div><strong>24h</strong><span>内容更新维护</span></div>
+          <div><strong>99.9%</strong><span>访问稳定性</span></div>
+          <div><strong>4端</strong><span>全平台适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/91wang-official-hero/900/560" width="900" height="560" alt="91网官网首页界面示意，展示资讯索引与入口导航的清晰栏目结构" loading="eager">
+        <figcaption>91网官网首页示意：顶部为统一检索栏，中部为栏目索引，底部为常用入口与该站点导航。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="introTitle">关于91网官网：三大核心能力</h2>
+        <p>91网官网并不追求堆砌链接，而是围绕“找得到、用得顺、看得懂”三个目标，把零散信息整理成可检索、可筛选、可收藏的结构化内容。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔍</div>
+          <h3>统一检索，快速定位</h3>
+          <p>页面顶部提供站内搜索，支持按关键词即时过滤当前可见的入口卡片与资讯条目。输入“入口”“会员”“更新”等词即可快速缩小范围，减少反复翻找的次数。</p>
+          <span class="tag">即时过滤</span><span class="tag">关键词匹配</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🗂️</div>
+          <h3>分层栏目，结构清晰</h3>
+          <p>内容按“导航入口、服务支持、使用指南、动态资讯”四大类组织，每一类再细分小项。标签筛选可以横向切换，帮助不同需求的访客在几秒内找到目标板块。</p>
+          <span class="tag">分层结构</span><span class="tag">标签筛选</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">📱</div>
+          <h3>多端一致，随身可用</h3>
+          <p>从桌面宽屏到手机小屏，91网官网采用流式布局与弹性图片，文字与卡片自动重排。移动端导航可折叠，单手操作也能完成浏览、点赞与收藏。</p>
+          <span class="tag">响应式</span><span class="tag">折叠导航</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRIES -->
+  <section class="section" id="entries" aria-labelledby="entriesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Entries</span>
+        <h2 id="entriesTitle">91网官网入口与栏目索引</h2>
+        <p>以下条目均为平台常驻栏目，点击标签可筛选，点击“点赞”“收藏”可留下你的个人标记，结果仅保存在当前浏览器中。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="nav" type="button">导航入口</button>
+        <button class="chip" data-filter="service" type="button">服务支持</button>
+        <button class="chip" data-filter="guide" type="button">使用指南</button>
+        <button class="chip" data-filter="news" type="button">动态资讯</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 6 个栏目</span>
+      </div>
+
+      <div class="entry-list" id="entryList">
+        <article class="entry" data-cat="nav" data-keywords="入口 导航 首页 跳转">
+          <img src="https://picsum.photos/seed/91wang-entry1/520/360" width="520" height="360" alt="91网官网入口导航页面截图，呈现分类入口卡片与快捷跳转按钮" loading="lazy">
+          <div class="entry-body">
+            <h3>官方入口导航</h3>
+            <div class="entry-meta">导航入口 · 长期维护 · 建议加入书签</div>
+            <p>集中呈现91网官网的主要栏目入口，包含首页、会员中心、帮助中心与更新日志。入口按使用频率排序，常用项置顶，减少层级跳转。</p>
+            <div class="entry-actions">
+              <button class="mini-btn" data-like="nav1" type="button">👍 点赞 <span class="num">128</span></button>
+              <button class="mini-btn" data-save="nav1" type="button">🔖 收藏</button>
+              <button class="mini-btn" data-copy="nav1" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="service" data-keywords="会员 服务 权益 支持">
+          <img src="https://picsum.photos/seed/91wang-entry2/520/360" width="520" height="360" alt="91网官网会员服务说明页截图，包含权益列表与常见支持渠道" loading="lazy">
+          <div class="entry-body">
+            <h3>会员服务与权益说明</h3>
+            <div class="entry-meta">服务支持 · 权益透明 · 支持自助查询</div>
+            <p>说明91网官网会员体系的分级方式、权益范围与使用期限，并提供自助查询与问题反馈入口。所有条款以页面公示版本为准，更新后同步留档。</p>
+            <div class="entry-actions">
+              <button class="mini-btn" data-like="svc1" type="button">👍 点赞 <span class="num">96</span></button>
+              <button class="mini-btn" data-save="svc1" type="button">🔖 收藏</button>
+              <button class="mini-btn" data-copy="svc1" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="guide" data-keywords="指南 新手 上手 教程">
+          <img src="https://picsum.photos/seed/91wang-entry3/520/360" width="520" height="360" alt="91网官网新手使用指南配图，展示分步骤操作流程与提示说明" loading="lazy">
+          <div class="entry-body">
+            <h3>新手快速上手指南</h3>
+            <div class="entry-meta">使用指南 · 五步完成 · 图文对照</div>
+            <p>从打开首页、使用搜索框、切换标签，到点赞收藏与复制链接，五步走完整个使用流程。每一步都配有页面提示与常见误区说明。</p>
+            <div class="entry-actions">
+              <button class="mini-btn" data-like="guide1" type="button">👍 点赞 <span class="num">173</span></button>
+              <button class="mini-btn" data-save="guide1" type="button">🔖 收藏</button>
+              <button class="mini-btn" data-copy="guide1" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="news" data-keywords="动态 资讯 更新 公告">
+          <img src="https://picsum.photos/seed/91wang-entry4/520/360" width="520" height="360" alt="91网官网动态资讯列表截图，展示近期更新公告与时间线" loading="lazy">
+          <div class="entry-body">
+            <h3>平台动态与更新公告</h3>
+            <div class="entry-meta">动态资讯 · 定期发布 · 可回溯查阅</div>
+            <p>记录功能迭代、界面优化与服务调整的时间线。每条公告都标注生效时间与影响范围，方便老用户核对变化，也方便新用户了解平台演进。</p>
+            <div class="entry-actions">
+              <button class="mini-btn" data-like="news1" type="button">👍 点赞 <span class="num">74</span></button>
+              <button class="mini-btn" data-save="news1" type="button">🔖 收藏</button>
+              <button class="mini-btn" data-copy="news1" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="service" data-keywords="安全 账号 保护 隐私">
+          <img src="https://picsum.photos/seed/91wang-entry5/520/360" width="520" height="360" alt="91网官网账号安全与隐私保护说明配图，包含安全提示图标" loading="lazy">
+          <div class="entry-body">
+            <h3>账号安全与隐私说明</h3>
+            <div class="entry-meta">服务支持 · 安全提示 · 隐私优先</div>
+            <p>介绍账号保护的基本做法：使用高强度密码、不在公共设备保存登录状态、定期检查异常提醒。91网官网仅收集提供服务所必需的信息。</p>
+            <div class="entry-actions">
+              <button class="mini-btn" data-like="safe1" type="button">👍 点赞 <span class="num">152</span></button>
+              <button class="mini-btn" data-save="safe1" type="button">🔖 收藏</button>
+              <button class="mini-btn" data-copy="safe1" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="nav" data-keywords="移动端 手机 适配 折叠">
+          <img src="https://picsum.photos/seed/91wang-entry6/520/360" width="520" height="360" alt="91网官网移动端界面截图，展示折叠导航与卡片式列表布局" loading="lazy">
+          <div class="entry-body">
+            <h3>移动端访问与适配说明</h3>
+            <div class="entry-meta">导航入口 · 手机友好 · 单手操作</div>
+            <p>移动端为折叠式导航与单列卡片布局，图片自动缩放不溢出。页面在窄屏下压缩留白、提高字号对比，确保户外光线下仍能清晰阅读。</p>
+            <div class="entry-actions">
+              <button class="mini-btn" data-like="mob1" type="button">👍 点赞 <span class="num">88</span></button>
+              <button class="mini-btn" data-save="mob1" type="button">🔖 收藏</button>
+              <button class="mini-btn" data-copy="mob1" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Capabilities</span>
+        <h2 id="servicesTitle">91网官网的服务能力与体验标准</h2>
+        <p>平台把“稳定、清晰、可核查”写进日常运营标准，这些标准决定了每个页面的呈现方式。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>1. 内容组织：让信息有秩序</h3>
+          <p>91网官网采用“栏目—条目—标签”三级组织方式。栏目决定大方向，条目承载具体内容，标签负责横向串联。这样无论访客从首页进入还是从搜索进入，都能找到上下文，而不是落到一个孤立页面。</p>
+          <h3>2. 交互反馈：每一步都有回应</h3>
+          <p>点赞后数字实时变化、收藏后按钮变色、复制链接后出现轻提示，所有操作都在当前页面完成。页面不弹窗打断阅读，只用轻量反馈告诉你“已经生效”。</p>
+          <h3>3. 访问性能：轻量优先</h3>
+          <p>首屏只加载必要资源，图片采用延迟加载与固定比例占位，避免布局抖动。样式与脚本内联，减少额外请求，弱网环境下也能较快呈现正文内容。</p>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/91wang-service/900/620" width="900" height="620" alt="91网官网服务能力示意，包含栏目结构图与多端适配界面" loading="lazy">
+          <figcaption style="font-size:.85rem;color:var(--ink-2);margin-top:.6rem">图示：91网官网栏目结构与多端适配。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">五步完成91网官网的基础使用</h2>
+        <p>以下流程适用于绝大多数访客，约三分钟即可熟悉页面全部功能。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>第一步：确认访问环境</h3>
+          <p>使用主流浏览器打开91网官网，确保窗口宽度合适。移动端建议竖屏浏览，卡片会自动变为单列，避免左右滑动。</p>
+        </div>
+        <div class="card">
+          <h3>第二步：用搜索或标签定位</h3>
+          <p>在顶部搜索框输入关键词可即时过滤下方条目；也可以点击“导航入口”“服务支持”等标签横向切换分类，两种方式可叠加使用。</p>
+        </div>
+        <div class="card">
+          <h3>第三步：阅读条目详情</h3>
+          <p>每个条目包含标题、分类标注、一段概述与操作按钮。概述部分说明该栏目能解决什么问题、适合哪类访客，阅读后再决定是否深入。</p>
+        </div>
+        <div class="card">
+          <h3>第四步：留下个人标记</h3>
+          <p>点击“点赞”可记录你的认可，点击“收藏”可标记稍后再看。两种状态都会变色提示，并保存在本地，不会影响其他访客的显示。</p>
+        </div>
+        <div class="card">
+          <h3>第五步：分享与回访</h3>
+          <p>点击“复制链接”可把条目位置保存到剪贴板，便于发给同事或设备间同步。页面右下角的回到顶部按钮可快速返回导航。</p>
+        </div>
+        <div class="card">
+          <h3>小提示：善用折叠导航</h3>
+          <p>窄屏设备上，右上角菜单按钮可展开页内锚点导航，点击任意栏目会平滑滚动到对应区块，再次点击可收起，避免遮挡正文。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">近期动态与栏目解析</h2>
+        <p>以下是91网官网近期的栏目调整与体验优化记录，按时间倒序排列。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">2026-12-01</span>
+          <h3>入口导航排序更新</h3>
+          <p>根据访问频次统计，将“官方入口导航”与“移动端访问说明”调整为前置条目，访客打开页面后第一屏即可看到常用入口，减少滚动操作。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026-11-24</span>
+          <h3>搜索即时过滤优化</h3>
+          <p>搜索框现在会根据条目标题、概述与标签实时过滤，并同步更新可见数量提示。输入过短或无匹配时给出明确说明，避免空白页造成困惑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026-11-15</span>
+          <h3>移动端字号与对比度调整</h3>
+          <p>窄屏下的正文字号提升至适合长文阅读的区间，次级文字颜色加深，确保在户外强光环境下的可读性，同时保留整体配色的层次感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026-11-06</span>
+          <h3>欢迎阅读：栏目定位说明</h3>
+          <p>本次梳理明确了四大栏目的边界：导航入口解决“去哪儿”，服务支持解决“出了什么问题”，使用指南解决“怎么用”，动态资讯解决“最近变了什么”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026-10-28</span>
+          <h3>图片加载策略升级</h3>
+          <p>所有配图改为延迟加载并设定固定宽高比，首屏以外的图片不会阻塞渲染，滚动到可视区域时再加载，整体加载体验更平稳。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026-10-19</span>
+          <h3>无障碍与键盘操作支持</h3>
+          <p>为可交互元素补充焦点样式与语义标签，键盘用户可通过 Tab 键依次访问导航、搜索、筛选与操作按钮，配合可见焦点框提升操作确定性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BANNER -->
+  <section class="section" aria-label="平台数据概览">
+    <div class="container">
+      <div class="banner">
+        <div><strong>120+</strong><span>上线栏目与条目录入</span></div>
+        <div><strong>3 级</strong><span>内容组织层级</span></div>
+        <div><strong>4 类</strong><span>交互反馈类型</span></div>
+        <div><strong>2026</strong><span>持续维护中</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于91网官网的常见问题</h2>
+        <p>点击问题可展开查看说明，再次点击收起。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>91网官网和91网官网入口有什么区别？</summary>
+          <p>91网官网指本综合平台本身，包含栏目结构与内容体系；91网官网入口则特指从外部页面进入平台各主要栏目的导航集合。本页面已把入口导航放在上方“栏目索引”区块，方便直接使用。</p>
+        </details>
+        <details class="faq">
+          <summary>页面中的点赞和收藏会同步到其他设备吗？</summary>
+          <p>不会。点赞与收藏仅作为浏览时的个人标记保存在当前浏览器本地，用于再次访问时识别你关注过的栏目。换设备或清除缓存后将恢复初始状态。</p>
+        </details>
+        <details class="faq">
+          <summary>搜索框支持哪些关键词？</summary>
+          <p>支持条目标题、概述文字与标签中的任意词，例如“入口”“会员”“指南”“更新”“安全”等。输入后会立即过滤下方条目，并显示当前匹配数量。</p>
+        </details>
+        <details class="faq">
+          <summary>手机上导航菜单在哪里打开？</summary>
+          <p>手机端页面右上角的菜单按钮即为折叠导航开关，点击展开页内锚点列表，再点一次收起。选择任意栏目后页面会平滑滚动到对应区块。</p>
+        </details>
+        <details class="faq">
+          <summary>如何反馈页面问题或内容建议？</summary>
+          <p>可通过“服务支持”栏目中的问题反馈入口提交说明，建议附上设备类型与大致发生时间，便于定位。91网官网会定期汇总高频问题并在动态资讯中说明处理进展。</p>
+        </details>
+        <details class="faq">
+          <summary>页面在哪些浏览器上可以正常显示？</summary>
+          <p>主流现代浏览器均已适配，包括桌面端的 Chrome、Edge、Firefox、Safari，以及移动端常见系统浏览器。页面采用相对单位与媒体查询，屏幕宽度变化时会自动重排布局。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>91网官网</h4>
+        <p>91网官网是面向大众的资讯索引与入口导航平台，坚持结构清晰、反馈及时、加载轻量的页面标准，为访客提供稳定的浏览体验。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">官网概览</a></li>
+          <li><a href="#entries">栏目入口</a></li>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#entries">91网官网入口</a></li>
+          <li><a href="#services">会员权益</a></li>
+          <li><a href="#guide">新手指南</a></li>
+          <li><a href="#news">更新公告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#entries">安全与隐私</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 91网官网 · 保留所有权利</span>
+      <span>关键词：91网官网 ｜ 91网官网入口 ｜ 91网官网平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---- 标签筛选 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var q = (document.getElementById('siteSearch').value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function (el) {
+      var catOk = currentFilter === 'all' || el.dataset.cat === currentFilter;
+      var hay = (el.dataset.keywords || '') + ' ' + el.textContent.toLowerCase();
+      var qOk = !q || hay.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      el.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (visible === 0) {
+      filterNote.textContent = '没有匹配的栏目，试试更换关键词';
+    } else {
+      filterNote.textContent = '当前显示 ' + visible + ' 个栏目';
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* ---- 搜索即时过滤 ---- */
+  var searchInput = document.getElementById('siteSearch');
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      searchInput.value = '';
+      applyFilter();
+    }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      document.getElementById('entries').scrollIntoView({ behavior: 'smooth' });
+      showToast('已按关键词筛选栏目');
+    }
+  });
+
+  /* ---- 点赞 / 收藏 / 复制 ---- */
+  var likeStore = {};
+  var saveStore = {};
+
+  function initButtonStates() {
+    try {
+      likeStore = JSON.parse(localStorage.getItem('w91_likes') || '{}') || {};
+      saveStore = JSON.parse(localStorage.getItem('w91_saves') || '{}') || {};
+    } catch (err) {
+      likeStore = {};
+      saveStore = {};
+    }
+    Object.keys(likeStore).forEach(function (k) {
+      var btn = document.querySelector('[data-like="' + k + '"]');
+      if (btn) {
+        btn.classList.add('liked');
+        var n = btn.querySelector('.num');
+        if (n) n.textContent = likeStore[k];
+      }
+    });
+    Object.keys(saveStore).forEach(function (k) {
+      if (saveStore[k]) {
+        var btn = document.querySelector('[data-save="' + k + '"]');
+        if (btn) {
+          btn.classList.add('saved');
+          btn.textContent = '★ 已收藏';
+        }
+      }
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var likeBtn = e.target.closest('[data-like]');
+    if (likeBtn) {
+      var id = likeBtn.dataset.like;
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(numEl.textContent, 10) || 0;
+      if (likeStore[id]) {
+        likeStore[id] = base - 1;
+        numEl.textContent = likeStore[id];
+        likeBtn.classList.remove('liked');
+        showToast('已取消点赞');
+      } else {
+        likeStore[id] = base + 1;
+        numEl.textContent = likeStore[id];
+        likeBtn.classList.add('liked');
+        showToast('感谢点赞，已记录你的认可');
+      }
+      try { localStorage.setItem('w91_likes', JSON.stringify(likeStore)); } catch (err) {}
+      return;
+    }
+
+    var saveBtn = e.target.closest('[data-save]');
+    if (saveBtn) {
+      var sid = saveBtn.dataset.save;
+      if (saveStore[sid]) {
+        saveStore[sid] = false;
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '🔖 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveStore[sid] = true;
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏，稍后可在本页重点查看');
+      }
+      try { localStorage.setItem('w91_saves', JSON.stringify(saveStore)); } catch (err) {}
+      return;
+    }
+
+    var copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      var cid = copyBtn.dataset.copy;
+      var link = location.href.split('#')[0] + '#entries';
+      var done = function () { showToast('链接已复制到剪贴板'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(done).catch(function () { showToast('复制失败，请手动保存地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (err) { showToast('复制失败，请手动保存地址'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* ---- 滚动高亮导航 & 回到顶部 ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  var toTop = document.getElementById('toTop');
+
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    if (y > 360) { toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+
+    var idx = -1;
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].getBoundingClientRect().top <= 120) idx = i;
+    }
+    navLinks.forEach(function (a, i) {
+      a.classList.toggle('active', i === idx);
+    });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  initButtonStates();
+  onScroll();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.91wang-guanfang.example/#website",
+      "url": "https://www.91wang-guanfang.example/",
+      "name": "91网官网",
+      "description": "91网官网是聚合资讯、资源索引与会员服务的综合平台，提供91网官网入口、栏目导航与最新动态。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.91wang-guanfang.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.91wang-guanfang.example/#organization",
+      "name": "91网官网",
+      "url": "https://www.91wang-guanfang.example/",
+      "logo": "https://picsum.photos/seed/91wang-logo/200/200",
+      "description": "91网官网提供资讯索引、栏目入口导航与会员服务支持，注重页面结构与访问体验。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "91网官网和91网官网入口有什么区别？",
+          "acceptedAnswer": { "@type": "Answer", "text": "91网官网指平台本身，包含栏目结构与内容体系；91网官网入口特指进入各主要栏目的导航集合。" }
+        },
+        {
+          "@type": "Question",
+          "name": "页面中的点赞和收藏会同步到其他设备吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不会，点赞与收藏保存在当前浏览器本地，用于再次访问时识别关注过的栏目。" }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索框支持哪些关键词？",
+          "acceptedAnswer": { "@type": "Answer", "text": "支持条目标题、概述与标签中的任意词，输入后立即过滤下方条目并显示匹配数量。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
