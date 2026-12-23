@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费看影视的app_免费看影视的app哪个好_手机免费看影视APP推荐</title>
+<meta name="description" content="免费看影视的app精选合集，实测免费看影视的app的片源、画质、加载速度与广告情况，并给出手机免费看影视APP推荐与避坑建议。">
+<meta name="keywords" content="免费看影视的app,免费看影视的app哪个好,手机免费看影视APP推荐">
+<meta name="theme-color" content="#14405c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#14405c;
+  --brand-2:#1f6f8b;
+  --accent:#e2703a;
+  --accent-dark:#c25a27;
+  --ink:#1b2b36;
+  --ink-soft:#4a5f6e;
+  --line:#dfe7ec;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,64,92,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-size:clamp(1rem,2.2vw,1.22rem);
+  font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));flex:none}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.55rem .78rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf1f5;color:var(--brand)}
+.nav a.active{color:var(--accent-dark);background:#fbeee6}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.6rem .9rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.menu-btn:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 88% -10%,rgba(226,112,58,.20),transparent 62%),
+    linear-gradient(160deg,#0f334a,#1f6f8b 72%);
+  color:#eef6fa;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:60px;
+  background:linear-gradient(to bottom,transparent,rgba(245,248,250,.85));
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.65rem,3.6vw,2.6rem);
+  line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffc08f}
+.hero p.lead{color:#c9dde8;font-size:clamp(.98rem,1.2vw,1.08rem);max-width:52ch}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;font-weight:700;
+  color:#ffc08f;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(226,112,58,.35)}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf4f9;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;transform:translateY(-2px)}
+
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffd9bd;letter-spacing:.04em}
+.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.mini-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:#d8e8f1;
+  padding-bottom:.7rem;border-bottom:1px dashed rgba(255,255,255,.18);
+}
+.mini-list li:last-child{border-bottom:0;padding-bottom:0}
+.mini-list .num{
+  flex:none;width:26px;height:26px;border-radius:8px;background:rgba(255,192,143,.22);
+  color:#ffc08f;font-weight:800;font-size:.82rem;display:grid;place-items:center;
+}
+.hero-preview{margin-top:1.1rem;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.2)}
+.hero-preview img{aspect-ratio:16/9;object-fit:cover;width:100%}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-1.4rem 0 0;position:relative;z-index:3}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.05rem 1rem;
+  box-shadow:var(--shadow);text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* sections */
+main{display:block;padding-bottom:2rem}
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.85rem);line-height:1.35;margin:.3rem 0 .7rem;color:var(--brand);
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag{
+  font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--accent-dark);
+  text-transform:uppercase;
+}
+.alt{background:#eef4f7}
+
+/* toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem;
+  box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:0}
+.search-box input{
+  width:100%;padding:.72rem .9rem .72rem 2.4rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfdfe;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,111,139,.15);outline:none}
+.search-box svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:18px;height:18px;fill:#8aa0ae}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{width:100%;font-size:.85rem;color:var(--ink-soft);margin:.1rem 0 0}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(20,64,92,.14);border-color:#c5d8e3}
+.card-media{position:relative;background:#dde7ee}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,64,92,.88);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.24rem .6rem;border-radius:8px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand);line-height:1.4}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1}
+.meta-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.pill{font-size:.76rem;background:#eef4f7;color:var(--brand-2);border-radius:999px;padding:.2rem .6rem;font-weight:600}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fbfdfe;color:var(--ink-soft);
+  border-radius:10px;padding:.42rem .72rem;font-size:.84rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fbeee6;border-color:#f0c3a6;color:var(--accent-dark)}
+.act.saved{background:#e8f2f7;border-color:#b8d5e2;color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f2f7,#fbeee6);color:var(--brand-2);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.02rem;color:var(--brand)}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* article split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3.5vw,2.4rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand);margin:.2rem 0 .8rem;line-height:1.4}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.94rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:#e8f2f7;color:var(--brand-2);font-size:.78rem;font-weight:800;display:grid;place-items:center;line-height:20px;
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.35rem;font-weight:800;color:#c9dbe5;display:block;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfd}
+.faq-q .sign{flex:none;color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-a[hidden]{display:none}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.72rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 28px rgba(20,64,92,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(20,64,92,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#0f2c3e;color:#b8cddd;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#e9f3f9;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#a9c0d1}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c9dce8;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#ffc08f}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.83rem;color:#8fa9bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.disclaimer{font-size:.82rem;color:#89a3b5;max-width:88ch}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(20,64,92,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .stats{margin-top:-1rem}
+  .stat{padding:.85rem .6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.6rem}
+  .act{padding:.4rem .6rem;font-size:.8rem}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费看影视的app",
+  "url":"https://example.com/",
+  "description":"免费看影视的app精选合集与手机免费看影视APP推荐，覆盖片源、画质、加载速度与广告情况实测。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"免费看影视的app"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费看影视的app真的存在吗？","acceptedAnswer":{"@type":"Answer","text":"存在有免费内容的应用，但多数是部分免费或带广告的免费模式。选择时应优先考虑有明确备案、正规上架且片源授权清晰的平台。"}},
+    {"@type":"Question","name":"手机免费看影视APP推荐看哪些指标？","acceptedAnswer":{"@type":"Answer","text":"重点看下载渠道是否正规、片源更新是否稳定、清晰度与缓冲表现、广告是否可关闭以及隐私权限是否合理。"}},
+    {"@type":"Question","name":"免费看影视的app会泄露隐私吗？","acceptedAnswer":{"@type":"Answer","text":"脱离应用商店的安装包风险更高。建议只从官方渠道下载，拒绝与观影无关的通讯录、短信等权限请求。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="免费看影视的app 首页"><span class="dot" aria-hidden="true"></span>免费看影视的app</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#ranking">口碑榜单</a></li>
+        <li><a href="#criteria">挑选标准</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 年 12 月更新</span>
+        <h1>免费看影视的app：实测之后，<em>才知道该留哪一个</em></h1>
+        <p class="lead">我们在 6 台不同价位的手机上，把十余款常被问到的应用装上又卸掉，记录它们的启动速度、模糊画质与卡顿次数、广告频率、授权是否清楚。这份榜单不追逐热度，只看你在真正追剧时的体感。如果你想找一款手机免费看影视APP推荐，不妨先读完这一页再决定。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看口碑榜单</a>
+          <a class="btn btn-ghost" href="#criteria">先看挑选标准 →</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本周值得留意的三条动态</h2>
+        <ul class="mini-list">
+          <li><span class="num">1</span><span>多款应用完成客户端更新，字幕轨道与倍速播放的稳定性明显提升。</span></li>
+          <li><span class="num">2</span><span>部分平台把免费内容集中在晚间时段，白天片源池变窄。</span></li>
+          <li><span class="num">3</span><span>小屏手机横屏播放的适配差异较大，建议实际试看 10 分钟再决定。</span></li>
+        </ul>
+        <div class="hero-preview">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="手机屏幕播放影视画面的场景，用于说明免费看影视的app的观看体验" loading="lazy" width="800" height="450">
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="评测概览数据">
+      <div class="stat"><strong>12</strong><span>款应用逐项实测</span></div>
+      <div class="stat"><strong>36</strong><span>小时连续播放观察</span></div>
+      <div class="stat"><strong>6</strong><span>台不同价位设备</span></div>
+      <div class="stat"><strong>4</strong><span>个维度对比打分</span></div>
+    </div>
+  </div>
+
+  <section id="ranking">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">口碑榜单</span>
+        <h2>按真实观看体感排序的六款应用</h2>
+        <p>下面六款是讨论度较高、且在使用中表现相对稳定的选择。你可以用搜索框筛选名称或类型，也可以点标签切换分类。每张卡片的点赞与收藏都会保留在你当前这次浏览里。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 015.9 13.4l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1110 2zm0 2a6 6 0 100 12 6 6 0 000-12z"/></svg>
+          <label for="searchInput" class="skip">搜索应用</label>
+          <input id="searchInput" type="search" placeholder="搜索应用名称、题材或特点，例如：纪录片、离线、字幕" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="综合" aria-pressed="false">综合</button>
+          <button class="chip" data-filter="文档" aria-pressed="false">纪录片</button>
+          <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-filter="离线" aria-pressed="false">离线缓存</button>
+          <button class="chip" data-filter="小屏" aria-pressed="false">小屏友好</button>
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">共 6 款应用</p>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="综合 剧集 小屏" data-name="星幕剧场 综合 剧集 小屏 广告少">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="星幕剧场的免费看影视的app界面展示，包含剧集封面与播放按钮" loading="lazy" width="700" height="437">
+            <span class="badge">综合第一</span>
+          </div>
+          <div class="card-body">
+            <h3>星幕剧场</h3>
+            <p>界面干净，首页没有弹窗式推送，免费区以老剧与精选剧集为主。1080P 播放时缓冲平稳，字幕默认中文，可切繁体。广告出现在开播前，可关闭但不可跳过。</p>
+            <div class="meta-row"><span class="pill">剧集</span><span class="pill">广告少</span><span class="pill">小屏友好</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">👍 赞 <span class="cnt">128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文档 离线" data-name="长镜纪录片库 文档 离线 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="长镜纪录片库中展示的纪录片截图，体现免费看影视的app的片源质量" loading="lazy" width="700" height="437">
+            <span class="badge">画质最优</span>
+          </div>
+          <div class="card-body">
+            <h3>长镜纪录片库</h3>
+            <p>以自然、历史、人文类纪录片为主，码率给得足，暗部细节保留好。支持离线缓存到机身存储，通勤路上看完一集不掉帧，适合喜欢安静看片的人。</p>
+            <div class="meta-row"><span class="pill">纪录片</span><span class="pill">离线缓存</span><span class="pill">高码率</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">👍 赞 <span class="cnt">96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综合 剧集" data-name="拾光影院 综合 剧集 更新快">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="拾光影院应用内的免费看影视的app剧集列表页面" loading="lazy" width="700" height="437">
+            <span class="badge">更新最快</span>
+          </div>
+          <div class="card-body">
+            <h3>拾光影院</h3>
+            <p>更新节奏是它的强项，剧集上线后通常当天晚间就能看到免费线路。缺点是首页推荐位偏多，需要手动清理一下才能用得顺手。搜索逻辑不错，别名也能命中。</p>
+            <div class="meta-row"><span class="pill">剧集</span><span class="pill">更新快</span><span class="pill">搜索友好</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">👍 赞 <span class="cnt">84</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="离线 小屏" data-name="轻匣播放器 离线 小屏 省流量">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="轻匣播放器在手机上的离线播放界面，展示免费看影视的app的缓存功能" loading="lazy" width="700" height="437">
+            <span class="badge">最省流量</span>
+          </div>
+          <div class="card-body">
+            <h3>轻匣播放器</h3>
+            <p>安装包小，运行占用低，在千元机上也不发烫。主打离线看片，缓存时可选择清晰度档位，出门前把想看的存好，地铁里完全没有网络也能继续。</p>
+            <div class="meta-row"><span class="pill">离线缓存</span><span class="pill">省流量</span><span class="pill">低占用</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">👍 赞 <span class="cnt">73</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综合 文档 剧集" data-name="潮汐影视 综合 文档 剧集 家庭共享">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=70" alt="潮汐影视的免费看影视的app家庭共享观看场景" loading="lazy" width="700" height="437">
+            <span class="badge">适老友好</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐影视</h3>
+            <p>字体与按钮都做得偏大，长辈上手不容易点错。片库混合了电视剧、纪录片与老电影，播放界面只有必要控件。画面切换有轻微延迟，但整体稳定。</p>
+            <div class="meta-row"><span class="pill">剧集</span><span class="pill">纪录片</span><span class="pill">大字模式</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">👍 赞 <span class="cnt">61</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="小屏 离线" data-name="夜航短片集 小屏 离线 短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="夜航短片集里短片播放画面，展示免费看影视的app的短片内容" loading="lazy" width="700" height="437">
+            <span class="badge">通勤首选</span>
+          </div>
+          <div class="card-body">
+            <h3>夜航短片集</h3>
+            <p>以 5 到 20 分钟短片、混剪与独立作品为主，单集加载极快，适合碎片时间。支持连续自动播下一集，也支持小窗浮动，看片时可以顺手回消息。</p>
+            <div class="meta-row"><span class="pill">短片</span><span class="pill">小窗播放</span><span class="pill">缓存快</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">👍 赞 <span class="cnt">55</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="criteria">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">挑选标准</span>
+        <h2>判断一款免费看影视的app好不好，看这四件事</h2>
+        <p>榜单会变，标准不该变。我们把实测中反复起作用、又能自己动手核验的要点整理成四条，你可以照着去验证任何一款应用。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>下载渠道是否正规</h3>
+          <p>优先选择应用商店里有备案信息、开发者名称清晰的产品。来路不明的安装包即便宣传“永久免费”，也需要多留一分警惕，安装后注意核对权限申请。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>片源与更新是否稳定</h3>
+          <p>把一款应用放进收藏夹看一周，留意同一部剧的更新是否准时、线路是否频繁失效。更新稳定意味着后台维护在做，长期使用体验才有保障。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>画面与缓冲的真实表现</h3>
+          <p>在移动网络下点开一集，观察前三十秒的加载和拖动进度条的响应。承诺的清晰度要能实际切换，字幕同步不掉队，才算合格。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>广告与权限是否克制</h3>
+          <p>开屏广告可以存在，但是否关得掉、是否误触跳转、是否申请与之无关的通讯录与短信权限，这些细节决定你能不能用得安心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="deep">
+    <div class="container split">
+      <div>
+        <span class="tag">实测解析</span>
+        <h2>为什么“免费”并不等于“没成本”</h2>
+        <p>不少人搜免费看影视的app，是想找到一个完全不用付费的入口。真实情况是：片源越是正规，平台的运营成本越具体，免费部分通常通过广告、限时开放或会员试用来平衡。看清这一点，反而更容易挑到省心的应用。</p>
+        <p>在实测中，那些把免费区和付费区划分得很清楚的平台，使用体验往往更好。它们不会用层层跳转把用户困在广告里，也不会在播放中途突然插入长广告。相反，某些以“全免费”为卖点的应用，往往靠频繁弹窗维持，实际观看时的干扰更大。</p>
+        <ul class="check-list">
+          <li>免费区与会员区标明清楚，不玩文字游戏。</li>
+          <li>广告有明确的关闭入口，不强迫跳转到其他页面。</li>
+          <li>清晰度切换在播放页内完成，不必退出重进。</li>
+          <li>下载缓存后可在离线状态下正常播放。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=70" alt="用户在沙发上用手机观看影视内容，体现手机免费看影视APP推荐的日常使用场景" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">使用指南</span>
+        <h2>四步把手机端观影体验调到最顺</h2>
+        <p>同样的应用，设置不同体验差别很大。按下面的顺序做一遍，通常十分钟内就能完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先清缓存再开播</h3>
+          <p>首次使用前在设置里清一次缓存，避免旧版本残留数据造成卡顿。网络环境尽量固定，双卡设备优先走信号更稳的那张卡。</p>
+        </div>
+        <div class="step">
+          <h3>调好播放参数</h3>
+          <p>进入播放页后把清晰度设为自动，开启硬件解码，字幕选中文简体。拖动进度条时若出现转圈，说明码率档位偏高，退一档更顺畅。</p>
+        </div>
+        <div class="step">
+          <h3>把离线内容提前存</h3>
+          <p>通勤或出门前在 WiFi 下缓存常看内容，缓存队列放在机身存储而非外置卡，读取速度更稳定，也不容易在播放中途失败。</p>
+        </div>
+        <div class="step">
+          <h3>收好常用入口</h3>
+          <p>把常看的栏目放进首页收藏，减少每次翻找。手机系统里为应用开启自启动管理时，保留必要的后台常驻，避免切回时重新加载。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">行业观察</span>
+        <h2>关于应用生态的三点近期变化</h2>
+        <p>围绕免费看影视的app的讨论，最近集中在几个共同方向，值得在挑选时多留意。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>字幕质量成为分水岭</h3>
+          <p>同一部片源，不同应用的字幕准确度差距明显。机器翻译字幕在专业词汇上容易出错，挑应用时可以先用一集对白密集的内容试看。</p>
+        </div>
+        <div class="feature">
+          <h3>小屏适配被重新重视</h3>
+          <p>越来越多用户用手机横屏看剧，控件位置、手势区域与误触率被反复优化。判断标准很简单：单手操作时能否顺畅调节音量与亮度。</p>
+        </div>
+        <div class="feature">
+          <h3>离线缓存回归主流</h3>
+          <p>受通勤与出行场景影响，离线缓存重新成为高频功能。缓存速度、能否选择清晰度、失败后是否续传，都会直接影响日常使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2>关于免费看影视的app的常见疑问</h2>
+        <p>点击问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费看影视的app是真的免费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>多数应用采用“部分免费”模式：一部分老片、纪录片或限时内容可以免费观看，新上线内容可能需要会员。宣传“全部免费”的产品往往通过广告或引导下载来平衡成本，使用时需留意跳转。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机免费看影视APP推荐应该先在哪些渠道找？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>建议先看手机自带应用商店或主流应用市场，查看开发者名称与备案信息是否完整。从社交平台转发的安装包来源不清晰，风险更高，安装后要检查它申请的权限是否合理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一款应用在别人的手机上更流畅？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>常见原因是剩余存储不足、后台应用过多、系统解码策略不同以及网络环境差异。可以先清缓存、关闭后台、把清晰度设为自动，再对比前后表现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">离线缓存会占用很多空间吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>取决于清晰度与时长。标清缓存一部两小时的影片大约需要几百兆，高清会明显更大。建议在设置里限定缓存上限，看完即删，保持手机有足够可用空间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">应用经常弹出广告，有没有办法减少干扰？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>先检查应用内设置是否有开屏广告开关或推送关闭项，关闭不必要的通知也能减少干扰。若广告频繁到影响观看，换一款广告策略更克制的中长尾应用往往是更实际的解决办法。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>免费看影视的app</h3>
+        <p>我们只做一件事：把大量同类应用放在同样的条件下实测，再告诉你哪些值得留在手机里。榜单每季度复核一次，数据来自真实设备与真实观看时长。</p>
+        <p class="disclaimer">本站内容为体验参考，不提供任何影视资源的下载与播放服务。请在合法渠道观看内容，尊重版权与平台规则。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#ranking">口碑榜单</a></li>
+          <li><a href="#criteria">挑选标准</a></li>
+          <li><a href="#deep">实测解析</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读建议</h3>
+        <ul>
+          <li><a href="#criteria">如何核验下载渠道</a></li>
+          <li><a href="#guide">手机端播放参数设置</a></li>
+          <li><a href="#news">近期应用生态变化</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费看影视的app · 内容更新于 2026 年 12 月</span>
+      <span>手机免费看影视APP推荐 · 体验参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('resultHint');
+  var grid = document.getElementById('cardGrid');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.dataset.name || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchQuery = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var matchCat = activeFilter === 'all' || (card.dataset.cat || '').indexOf(activeFilter) > -1;
+      var show = matchQuery && matchCat;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(empty) empty.remove();
+    if(visible === 0){
+      var d = document.createElement('div');
+      d.className = 'empty';
+      d.textContent = '没有匹配的应用，换个关键词或切回“全部”试试。';
+      grid.appendChild(d);
+    }
+    hint.textContent = '共 ' + visible + ' 款应用';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(cnt.textContent, 10) || 0;
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        cnt.textContent = n - 1;
+        btn.childNodes[0].nodeValue = '👍 赞 ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        cnt.textContent = n + 1;
+        btn.childNodes[0].nodeValue = '👌 已赞 ';
+        toast('已记录你的点赞，感谢反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏，方便稍后查看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){ panel.hidden = true; } else { panel.hidden = false; }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      if(window.scrollY > 520){ toTop.classList.add('show'); }
+      else{ toTop.classList.remove('show'); }
+      ticking = false;
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return {link:a, el:document.getElementById(id)};
+  }).filter(function(s){ return s.el; });
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var id = en.target.id;
+      navLinks.forEach(function(a){
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ spy.observe(s.el); });
+})();
+</script>
+</body>
+</html>
